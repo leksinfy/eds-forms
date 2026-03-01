@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 mountpoints:
   /:
     url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main"
@@ -11,3 +12,10 @@ url:https://author-p96753-e1733420.adobeaemcloud.com//bin/franklin.delivery/leks
 type: "markup" 
 suffix: ".html"
 >>>>>>> 43fd56b (Create fstab.yaml)
+=======
+mountpoints:
+  /:
+    url: https://author-p96753-e1523920.adobeaemcloud.com/bin/franklin.delivery/leks-infy/eds-forms/main 
+    type: "markup"
+    suffix: ".html"
+>>>>>>> 6336e8c (Update fstab.yaml)
